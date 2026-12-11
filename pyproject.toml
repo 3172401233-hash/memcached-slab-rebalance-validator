@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "memcached-slab-rebalance-validator"
+version = "0.1.0"
+description = "Stdlib-only deterministic validator for memcached slab rebalance races"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["memcached_slab_rebalance_validator*"]
+
+[tool.unittest]
+start-dir = "tests"
+pattern = "test_*.py"
